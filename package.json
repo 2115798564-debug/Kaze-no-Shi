@@ -1,0 +1,27 @@
+{
+  "name": "kaze-no-shi",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pack:web": "node scripts/pack-source.mjs --dist",
+    "pack:offline": "node scripts/pack-offline.mjs",
+    "pack:source": "node scripts/pack-source.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "postprocessing": "6.38.0",
+    "simplex-noise": "4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.0",
+    "@types/three": "0.180.0",
+    "vite": "^7.1.9",
+    "typescript": "~5.9.3",
+    "fflate": "^0.8.2"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+kaze-no-shi.html
+*.zip
+.vite/
+.cache/
+.env*
+*.log
+coverage/
+.DS_Store

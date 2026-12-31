@@ -1,0 +1,27 @@
+{
+  "hokkaido": {
+    "hdri": null,
+    "models": [],
+    "audio": []
+  },
+  "kyoto": {
+    "hdri": null,
+    "models": [],
+    "audio": []
+  },
+  "twilight": {
+    "hdri": null,
+    "models": [],
+    "audio": []
+  },
+  "kamakura": {
+    "hdri": null,
+    "models": [],
+    "audio": []
+  },
+  "arashiyama": {
+    "hdri": null,
+    "models": [],
+    "audio": []
+  }
+}
